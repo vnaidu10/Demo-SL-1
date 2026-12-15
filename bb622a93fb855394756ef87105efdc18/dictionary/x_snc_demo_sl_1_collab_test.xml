@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="e7a66b23fb4d1794756ef87105efdcb9" label="Collab test" max_length="40" name="x_snc_demo_sl_1_collab_test" type="collection">
+        <element label="Column 2" max_length="40" name="column_2" type="string"/>
+        <element label="Column 1" max_length="40" name="column_1" type="string"/>
+    </element>
+</database>
